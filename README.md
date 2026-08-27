@@ -36,7 +36,6 @@ instead of just calling an LLM and hoping:
 
 ## Architecture
 
-
 ```
 ┌─────────────┐      upload resume       ┌──────────────────────────┐
 │   React     │ ───────────────────────▶ │  FastAPI                 │
@@ -179,6 +178,3 @@ docker compose up --build
 
 [Kaggle: Resume Dataset](https://www.kaggle.com/datasets/rayyankauchali0/resume-dataset)
 — `Category` / `Resume` columns used to train the job-family classifier.
-#   A I - P o w e r e d - I n t e l l i g e n t - H i r i n g - A s s i s t a n t  
- #   A I - P o w e r e d - I n t e l l i g e n t - H i r i n g - A s s i s t a n t  
- 
