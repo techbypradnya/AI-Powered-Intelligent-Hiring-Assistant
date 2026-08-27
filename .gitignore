@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+*.egg-info/
+
+# Backend runtime data
+backend/hiring_assistant.db
+backend/ml/artifacts/
+backend/ml/raw_data/
+backend/ml/processed_resumes.csv
+backend/data/uploads/
+backend/data/vector_store/
+.env
+
+# Node / frontend
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# OS / editor
+.DS_Store
+.vscode/
+.idea/

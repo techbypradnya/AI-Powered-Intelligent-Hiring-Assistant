@@ -1,0 +1,12 @@
+Daniel Kim
+
+2 years experience as a Frontend Developer.
+
+Skills: javascript, react, html, css, tailwind, rest api, git, responsive design.
+
+Experience:
+- Built and maintained customer-facing dashboards using React and Tailwind CSS.
+- Collaborated with backend engineers to integrate REST APIs.
+- Improved page load performance by 30% through code splitting and lazy loading.
+
+Education: B.S. in Information Technology.

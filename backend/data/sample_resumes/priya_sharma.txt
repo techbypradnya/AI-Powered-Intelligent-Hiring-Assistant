@@ -1,0 +1,15 @@
+Priya Sharma
+
+5 years experience as a Data Scientist.
+
+Skills: python, machine learning, deep learning, pytorch, scikit-learn, pandas, numpy,
+sql, nlp, aws, docker, statistics, data visualization.
+
+Experience:
+- Built and deployed machine learning models for customer churn prediction, improving
+  retention by 12%.
+- Led a team developing an NLP pipeline for support ticket classification using
+  transformers and huggingface.
+- Designed and maintained data pipelines on AWS (S3, SageMaker, Lambda).
+
+Education: M.S. in Computer Science, specialization in Machine Learning.

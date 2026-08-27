@@ -1,0 +1,9 @@
+{
+  "programming_languages": ["python", "java", "javascript", "typescript", "c++", "c#", "go", "rust", "sql", "r", "scala", "kotlin", "swift", "php"],
+  "web_frameworks": ["react", "angular", "vue", "django", "flask", "fastapi", "spring", "express", "next.js", "node.js", ".net"],
+  "data_ml": ["machine learning", "deep learning", "nlp", "computer vision", "pytorch", "tensorflow", "keras", "scikit-learn", "pandas", "numpy", "opencv", "huggingface", "llm", "transformers", "xgboost", "data science", "statistics"],
+  "cloud_devops": ["aws", "azure", "gcp", "docker", "kubernetes", "terraform", "ci/cd", "jenkins", "git", "github actions", "linux"],
+  "databases": ["mysql", "postgresql", "mongodb", "redis", "elasticsearch", "cassandra", "oracle", "sqlite", "dynamodb"],
+  "soft_skills": ["communication", "leadership", "teamwork", "problem solving", "project management", "agile", "scrum"],
+  "other": ["rest api", "graphql", "microservices", "system design", "unit testing", "tdd", "data structures", "algorithms"]
+}

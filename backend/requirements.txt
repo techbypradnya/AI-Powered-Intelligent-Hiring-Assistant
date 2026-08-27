@@ -1,0 +1,23 @@
+fastapi==0.115.0
+uvicorn[standard]==0.30.6
+pydantic==2.9.2
+python-multipart==0.0.9
+sqlalchemy==2.0.35
+scikit-learn==1.5.2
+sentence-transformers==3.1.1
+# tf-keras is required only as a compatibility shim: if TensorFlow happens to be
+# installed in the same environment, `transformers` auto-detects it and crashes
+# on import under Keras 3 unless this shim is present. Harmless if TensorFlow
+# isn't installed at all.
+tf-keras==2.17.0
+faiss-cpu==1.8.0.post1
+pdfplumber==0.11.4
+python-docx==1.1.2
+wordninja==2.0.0
+spacy==3.7.6
+pandas==2.2.3
+numpy==1.26.4
+joblib==1.4.2
+python-dotenv==1.0.1
+anthropic==0.34.2
+reportlab==3.6.12
